@@ -1,0 +1,9 @@
+{
+  "name": "beauty-software-knowledge-base",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build-content.js",
+    "start": "node server.js"
+  }
+}
